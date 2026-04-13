@@ -1,71 +1,97 @@
-# 🚀 Hi, I'm Vivek Trivedi  
+# 🚀 Vivek Trivedi
 
-💻 **MERN Stack Developer** | 📊 **Data Visualization Enthusiast** | 🤖 **AI/ML Learner**
+**Full Stack Developer | MERN Stack | Java & JavaFX | Data Analytics | AI/ML Enthusiast**
 
----
-
-## 👨‍💻 About Me
-
-I am a passionate developer focused on building scalable web applications using the **MERN stack (MongoDB, Express, React, Node.js)**.
-
-I love turning raw data into meaningful insights through **data visualization**, and I’m currently expanding my skills in **Artificial Intelligence & Machine Learning**.
+📍 Open to Internships | Collaboration | Real-world Projects
 
 ---
 
-## 🛠️ Tech Stack
+## 👨‍💻 Professional Summary
+
+Results-driven **Full Stack Developer** with hands-on experience in building scalable web applications using the **MERN stack (MongoDB, Express.js, React.js, Node.js)**.
+
+Strong foundation in **Java and Object-Oriented Programming**, with experience in developing desktop applications using **JavaFX**.
+
+Skilled in **data analysis and visualization** using Python tools and **Power BI**, with the ability to convert raw data into actionable insights.
+
+Currently expanding expertise in **Machine Learning and Artificial Intelligence**, with a focus on real-world problem solving and predictive modeling.
+
+---
+
+## 🛠️ Technical Skills
+
+### 💻 Programming Languages
+
+* Java
+* JavaScript
+* Python
 
 ### 🌐 Web Development
-- HTML
-- Javascript
-- Css
-- Tailwind Css
-- MongoDB  
-- Express.js  
-- React.js  
-- Node.js  
+
+* HTML5, CSS3, Tailwind CSS
+* React.js
+* Node.js
+* Express.js
+* MongoDB
+
+### ☕ Java Development
+
+* Core Java
+* JavaFX (Desktop Applications)
+* OOP Concepts, Multithreading
+
+### 📊 Data Analytics & Visualization
+
+* Python (NumPy, Pandas)
+* Matplotlib, Seaborn, Plotly
+* Power BI
+* Chart.js, D3.js
+
+### 🤖 AI / Machine Learning
+
+* Scikit-learn
+* Data Preprocessing
+* Model Training & Evaluation
+* Basics of Deep Learning
 
 ---
 
-### 📊 Data Visualization
-- Python (**Matplotlib, Seaborn, Plotly**)  
-- Power BI / Tableau *(if applicable)*  
-- Chart.js / D3.js  
+## 🚀 Key Projects & Experience
+
+* Developed **full-stack MERN applications** with REST APIs and responsive UI
+* Built **interactive dashboards** using Power BI for data-driven decision making
+* Implemented **data visualization solutions** to analyze trends and patterns
+* Created **JavaFX desktop applications** demonstrating OOP and UI design principles
+* Practiced **machine learning models** including classification and regression
 
 ---
 
-### 🤖 AI / ML (Learning)
-- Python  
-- NumPy, Pandas  
-- Scikit-learn  
-- Basics of Deep Learning  
+## 🎯 Current Focus
+
+* Building production-ready **MERN stack applications**
+* Strengthening **Data Structures & Algorithms**
+* Exploring **AI/ML real-world use cases**
+* Improving **system design & scalability concepts**
 
 ---
 
-## 📌 Current Focus
+## 🤝 Collaboration & Opportunities
 
-- 🚀 Building full-stack MERN applications  
-- 📊 Creating impactful data visualizations  
-- 🤖 Learning Machine Learning & AI concepts  
-- 🧠 Improving problem-solving skills  
+Actively seeking:
 
----
-
-## 🤝 Looking For
-
-I’m open to:
-
-- Collaboration on **MERN projects**  
-- Contributions in **AI/ML beginner projects**  
-- Opportunities to work on **real-world problems**  
+* Software Development Internships
+* MERN Stack Projects
+* AI/ML Beginner-Friendly Contributions
+* Open Source Collaboration
 
 ---
 
-## ⭐ Support
+## ⭐ Additional Highlights
 
-If you like my work, consider:
-
-- ⭐ Starring my repositories  
-- 🤝 Collaborating with me  
-- 💡 Sharing ideas  
+* Strong problem-solving mindset
+* Quick learner with adaptability to new technologies
+* Passionate about building impactful and user-centric solutions
 
 ---
+
+📌 *“Focused on writing clean code, solving real problems, and continuously evolving as a developer.”*
